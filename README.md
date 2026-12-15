@@ -51,6 +51,6 @@ O **Agrupamento Espectral com ajuste automático de escala e Laplaciana simétri
 - **Custo computacional:** o cálculo de `sq_dist` ($n \times n \times d$) e a decomposição espectral densa (`scipy.linalg.eigh`) tornam-se custosos para conjuntos com quantidades muito grandes de amostras.
 - **Sensibilidade a `local_k` e grafos esparsos:** testar variações de `local_k` (por exemplo, em `make_circles`, o segundo autovalor já aparece ligeiramente acima de zero) e comparar o grafo RBF completo com grafos `knn` ou `epsilon` em dados mais ruidosos ou de maior dimensionalidade.
 
-Se quiser, podemos explorar ajustes em `local_k`, testar grafos esparsos (`knn` / `epsilon`) ou analisar o comportamento em outro conjunto de dados.
+
 
 </div>
