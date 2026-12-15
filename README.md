@@ -8,7 +8,7 @@
 
 Este relatório avalia uma implementação em Python de **Agrupamento Espectral desenvolvido do zero**, utilizando a **Laplaciana simétrica normalizada**, definida por:
 
-$L_{sym} = I - D^{-1/2} W D^{-1/2}$
+L_sym = I - D^(-1/2) W D^(-1/2)
 
 com normalização L2 por linha nos autovetores e **Ajuste Automático de Escala (Self-Tuning)**, que utiliza uma escala local adaptativa baseada na distância ao $k$-ésimo vizinho mais próximo, com `local_k = 7`.
 
