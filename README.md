@@ -26,6 +26,10 @@ O experimento compara **K-Means** e **Agrupamento Espectral** em três conjuntos
 
 A figura abaixo resume os 12 gráficos gerados pelo experimento de comparação (3 conjuntos de dados × 4 colunas: grafo de similaridade com limiar `0.15`, espectro dos 12 menores autovalores de $L_{\text{sym}}$, agrupamento via K-Means e agrupamento espectral).
 
+![Distribuição de Y: Cluster versus Cluster + CUPED](fig1.jpeg)
+
+**Figura 1 — Resultados**
+
 ### Métricas e Observações por Conjunto de Dados
 
 | **Conjunto de Dados** | **k** | **K-Means (ARI)** | **Agrupamento Espectral (ARI)** | **Agrupamento Espectral (Silhouette)** | **Comportamento do Espectro Lsym** |
